@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ac-ppnet-hrv"
+version = "2.6.0"
+description = "AC-PPNet: Directional concentration for radar heartbeat localization and selective interval reporting"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "torch>=1.10",
+]
+
+[tool.setuptools.packages.find]
+include = ["ac_ppnet*"]
